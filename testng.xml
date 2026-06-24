@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/yash/Desktop/ducat/seleniumMaven/src/test/java/Testng_demo/Login_Demo.java">
+        <classes>
+            <class name="Testng_demo.Login_Demo">
+                <methods>
+                    <include name="enter_login_credentials"/>
+                    <include name="click_on_login_button"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
